@@ -1,0 +1,23 @@
+h1 { color: #70152f; }            /* všechny nadpisy h1 */
+.popisek { font-size: 14px; }     /* prvky s class="popisek" */
+#galerie { margin-top: 32px; }    /* prvek s id="galerie" (na stránce jen jednou) */
+header p { opacity: 0.8; }        /* odstavce uvnitř záhlaví */
+button:hover { background: orange; }  /* tlačítko, nad kterým je myš */
+
+h2 { color: #157035; }            /* všechny nadpisy h1 */
+.popisek { font-size: 14px; }     /* prvky s class="popisek" */
+#galerie { margin-top: 32px; }    /* prvek s id="galerie" (na stránce jen jednou) */
+header p { opacity: 0.8; }        /* odstavce uvnitř záhlaví */
+button:hover { background: orange; }  /* tlačítko, nad kterým je myš */
+
+h3 { color: #07717e; }            /* všechny nadpisy h1 */
+.popisek { font-size: 14px; }     /* prvky s class="popisek" */
+#galerie { margin-top: 32px; }    /* prvek s id="galerie" (na stránce jen jednou) */
+header p { opacity: 0.8; }        /* odstavce uvnitř záhlaví */
+button:hover { background: rgb(219, 147, 14); }  /* tlačítko, nad kterým je myš */
+
+/* Okno s 3D modelem */
+model-viewer {
+    width: 30%;
+    height: 400px;
+    background-color: #d6ec9b;
